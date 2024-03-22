@@ -1,5 +1,5 @@
-Welcome to the arcstone09.github.io wiki!
-`{% comment %}"Pseudo-code" to illustrate the concept{% endcomment %}
+```
+{% comment %}"Pseudo-code" to illustrate the concept{% endcomment %}
 {% assign all_categories = "" %}
 {% for post in site.posts %}
   {% assign all_categories = all_categories | append: post.categories | join: "," %}
@@ -26,4 +26,4 @@ Welcome to the arcstone09.github.io wiki!
     {% endif %}
   {% endfor %}
 {% endfor %}
-`
+```
